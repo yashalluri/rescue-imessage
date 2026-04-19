@@ -1,0 +1,29 @@
+{
+  "name": "rescue-imessage",
+  "version": "0.1.0",
+  "description": "Rescue — engineered escape texts over iMessage. Text it when you're stuck somewhere; it texts you back something believable you can hold up to escape.",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": {
+    "start": "node --import tsx src/index.ts",
+    "dev": "node --import tsx --watch src/index.ts",
+    "bun": "bun run src/index.ts",
+    "bun:dev": "bun --watch run src/index.ts",
+    "typecheck": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.90.0",
+    "@photon-ai/imessage-kit": "^2.1.2",
+    "better-sqlite3": "^11.7.0",
+    "dotenv": "^16.4.5"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.12",
+    "@types/node": "^22.10.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}
